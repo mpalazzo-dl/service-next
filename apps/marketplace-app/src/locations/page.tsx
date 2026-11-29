@@ -2,7 +2,8 @@
  * Copyright 2026 The Service Next authors
  * SPDX-License-Identifier: Apache-2.0
  *
- * "Service Next" page in the space navigation: re-run checks, update the content model after upgrading, and manage
+ * "Service Next" page in the space navigation: re-run checks, update the content model after upgrading, get the code
+ * and site API keys, and manage
  * Live Preview domains without going back to the app configuration.
  */
 import type { PageAppSDK } from '@contentful/app-sdk';
@@ -15,7 +16,7 @@ import {
   type PreflightResult,
 } from '@service-next/setup';
 import { useState } from 'react';
-import { DomainsStep, InstallStep, ManagementTokenCard, PreflightStep } from '../components/steps';
+import { DomainsStep, GetCodeStep, InstallStep, ManagementTokenCard, PreflightStep } from '../components/steps';
 import { REPO_URL, useSetupContext } from '../lib/setup-context';
 
 export function PageScreen() {
@@ -42,15 +43,26 @@ export function PageScreen() {
           <PreflightStep ctx={ctx} result={pre} onResult={setPre} />
           <InstallStep ctx={ctx} preflightResult={pre} report={report} onReport={setReport} />
           {params.previewSecret ? (
-            <DomainsStep
-              ctx={ctx}
-              domains={domains}
-              onDomains={setDomains}
-              previewSecret={params.previewSecret}
-              webhookSecret={params.webhookSecret ?? params.previewSecret}
-            />
+            <>
+              <GetCodeStep
+                ctx={ctx}
+                previewSecret={params.previewSecret}
+                webhookSecret={params.webhookSecret ?? params.previewSecret}
+                siteUrl={domains[0] ?? DEFAULT_DEV_URL}
+              />
+              <DomainsStep
+                ctx={ctx}
+                domains={domains}
+                onDomains={setDomains}
+                previewSecret={params.previewSecret}
+                webhookSecret={params.webhookSecret ?? params.previewSecret}
+              />
+            </>
           ) : (
-            <Paragraph>Open the app configuration to set up domains and Live Preview.</Paragraph>
+            <Paragraph>
+              Open the app configuration (Apps → Service Next → Configure) and click Save once to get the code, API
+              keys and Live Preview set up.
+            </Paragraph>
           )}
         </Stack>
       </Box>
