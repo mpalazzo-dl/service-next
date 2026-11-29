@@ -12,3 +12,5 @@ storybook-static
 .sf
 .vercel
 .env*
+!.env.example
+!.env.default
