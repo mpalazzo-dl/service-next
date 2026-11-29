@@ -10,3 +10,5 @@ coverage
 storybook-static
 .sfdx
 .sf
+.vercel
+.env*
