@@ -1,0 +1,10 @@
+{
+  "name": "@service-next/search",
+  "version": "0.1.0",
+  "description": "Pluggable Knowledge search for Service Next. Ships a Contentful provider; Algolia and others are coming soon.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "test": "vitest run", "typecheck": "tsc -p tsconfig.json" }
+}

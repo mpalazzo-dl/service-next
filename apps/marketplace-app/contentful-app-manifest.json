@@ -1,0 +1,22 @@
+{
+  "name": "Service Next",
+  "description": "Turnkey Knowledge Base for Salesforce Service Cloud: checks your space, installs the content model, Views and topics, links the open-source site, and sets up Live Preview.",
+  "locations": [
+    {
+      "location": "app-config"
+    },
+    {
+      "location": "page",
+      "navigationItem": {
+        "name": "Service Next",
+        "path": "/"
+      }
+    },
+    {
+      "location": "entry-sidebar"
+    }
+  ],
+  "parameters": {
+    "installation": []
+  }
+}

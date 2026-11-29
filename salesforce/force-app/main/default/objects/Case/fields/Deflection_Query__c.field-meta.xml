@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Deflection_Query__c</fullName>
+    <label>Deflection Query</label>
+    <description>What the customer typed when the help center suggested articles before this case was created.</description>
+    <type>Text</type>
+    <length>255</length>
+</CustomField>

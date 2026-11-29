@@ -1,0 +1,38 @@
+{
+  "name": "@service-next/marketplace-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Service Next installer for the Contentful Marketplace: checks the space, installs the Knowledge Base model, Views and topics, links the code, and sets up Live Preview domains.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 1234",
+    "build": "tsc -p tsconfig.json && vite build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run --passWithNoTests",
+    "create-app-definition": "contentful-app-scripts create-app-definition",
+    "upload": "contentful-app-scripts upload --bundle-dir ./dist",
+    "upload-ci": "contentful-app-scripts upload --ci --bundle-dir ./dist --organization-id $CONTENTFUL_ORG_ID --definition-id $CONTENTFUL_APP_DEF_ID --token $CONTENTFUL_ACCESS_TOKEN"
+  },
+  "dependencies": {
+    "@contentful/app-sdk": "5.2.0",
+    "@contentful/f36-components": "6.34.0",
+    "@contentful/f36-icons": "6.34.0",
+    "@contentful/f36-tokens": "6.3.1",
+    "@contentful/react-apps-toolkit": "3.0.1",
+    "@service-next/search": "workspace:*",
+    "@service-next/setup": "workspace:*",
+    "contentful-management": "12.21.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@contentful/app-scripts": "4.1.16",
+    "@types/react": "19.1.13",
+    "@types/react-dom": "19.1.9",
+    "@vitejs/plugin-react": "5.0.3",
+    "typescript": "5.9.2",
+    "vite": "7.3.5",
+    "vitest": "4.1.10"
+  }
+}

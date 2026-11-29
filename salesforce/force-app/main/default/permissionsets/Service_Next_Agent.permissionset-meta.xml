@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Assign to the Agentforce Service Agent's user (and admins testing in Agent Builder) so actions can call the site. -->
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Service Next Agent</label>
+    <description>Agentforce access to the Service Next knowledge API through the Service Next Named Credential.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <classAccesses><apexClass>ServiceNextApi</apexClass><enabled>true</enabled></classAccesses>
+    <classAccesses><apexClass>ServiceNextSearchKnowledge</apexClass><enabled>true</enabled></classAccesses>
+    <classAccesses><apexClass>ServiceNextGetArticle</apexClass><enabled>true</enabled></classAccesses>
+    <externalCredentialPrincipalAccesses>
+        <enabled>true</enabled>
+        <externalCredentialPrincipal>Service_Next-ServiceNextPrincipal</externalCredentialPrincipal>
+    </externalCredentialPrincipalAccesses>
+</PermissionSet>

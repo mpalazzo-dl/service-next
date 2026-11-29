@@ -1,0 +1,21 @@
+{
+  "required": ["query"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "query": {
+      "title": "Query",
+      "description": "The customer's question, rephrased as search keywords if long",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": true
+    },
+    "channel": {
+      "title": "Channel",
+      "description": "Public for anonymous customers (default), Customer or Partner for verified users, Internal for employees",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": false
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

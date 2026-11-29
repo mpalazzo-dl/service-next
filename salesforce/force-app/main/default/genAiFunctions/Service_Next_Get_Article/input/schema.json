@@ -1,0 +1,21 @@
+{
+  "required": ["articleId"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "articleId": {
+      "title": "Article ID",
+      "description": "The id of an article returned by Search Knowledge",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": false
+    },
+    "channel": {
+      "title": "Channel",
+      "description": "Same channel used for the search",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isUserInput": false
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

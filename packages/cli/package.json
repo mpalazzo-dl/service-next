@@ -1,0 +1,31 @@
+{
+  "name": "@service-next/cli",
+  "version": "0.1.0",
+  "description": "Service Next CLI: create-site, models, space setup (Views, taxonomy, Live Preview), seed, Salesforce Knowledge import/sync.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "service-next": "./src/bin/sn.ts",
+    "sn": "./src/bin/sn.ts",
+    "create-service-next": "./src/bin/create-service-next.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json",
+    "build:seed": "tsx scripts/build-seed.ts"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.11.0",
+    "@service-next/setup": "workspace:*",
+    "commander": "^14.0.0",
+    "giget": "^2.0.0",
+    "node-html-parser": "^7.0.1",
+    "picocolors": "^1.1.1",
+    "tsx": "^4.20.0",
+    "@contentful/rich-text-html-renderer": "^17.1.0",
+    "@service-next/search": "workspace:*"
+  },
+  "devDependencies": {
+    "@contentful/rich-text-types": "^17.2.7"
+  }
+}

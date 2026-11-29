@@ -1,0 +1,19 @@
+{
+  "name": "@service-next/setup",
+  "version": "0.1.0",
+  "description": "Service Next install engine: content model, preflight checks, installer, Views, taxonomy, Live Preview environments and sample content. Runs in Node (CLI) and in the browser (Contentful app).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./model": "./src/models/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@contentful/rich-text-types": "^17.2.7"
+  }
+}

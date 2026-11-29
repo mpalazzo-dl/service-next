@@ -1,0 +1,21 @@
+{
+  "unevaluatedProperties": false,
+  "properties": {
+    "answerContext": {
+      "title": "Knowledge Context",
+      "description": "Matching articles as Markdown, each with a Source URL to cite",
+      "lightning:type": "lightning__textType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    },
+    "resultCount": {
+      "title": "Result Count",
+      "lightning:type": "lightning__integerType",
+      "lightning:isPII": false,
+      "copilotAction:isDisplayable": false,
+      "copilotAction:isUsedByPlanner": true
+    }
+  },
+  "lightning:type": "lightning__objectType"
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <name>Knowledge Content Gaps</name>
+    <description>Last 30 days: not-helpful votes by article and searches with no results — the articles to fix or write next.</description>
+    <format>Summary</format>
+    <reportType>Knowledge_Signals__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <columns><field>Knowledge_Signal__c.Article_Title__c</field></columns>
+    <columns><field>Knowledge_Signal__c.Query__c</field></columns>
+    <columns><field>Knowledge_Signal__c.Comment__c</field></columns>
+    <columns><field>Knowledge_Signal__c.Vote__c</field></columns>
+    <columns><field>CREATED_DATE</field></columns>
+    <filter>
+        <criteriaItems>
+            <column>Knowledge_Signal__c.Type__c</column>
+            <operator>equals</operator>
+            <value>Vote,Comment,NoResults</value>
+        </criteriaItems>
+    </filter>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Knowledge_Signal__c.Type__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <timeFrameFilter>
+        <dateColumn>CREATED_DATE</dateColumn>
+        <interval>INTERVAL_LAST30</interval>
+    </timeFrameFilter>
+</Report>

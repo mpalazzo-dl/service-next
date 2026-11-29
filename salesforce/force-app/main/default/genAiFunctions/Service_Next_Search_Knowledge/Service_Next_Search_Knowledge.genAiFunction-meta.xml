@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Search the Service Next help center for articles that answer the customer's question. Use for any product, billing, account or how-to question before answering.</description>
+    <invocationTarget>ServiceNextSearchKnowledge</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <masterLabel>Search Knowledge (Service Next)</masterLabel>
+</GenAiFunction>

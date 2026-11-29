@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Get the full content of one Service Next help article by its id, when a search result looks relevant but you need the complete steps.</description>
+    <invocationTarget>ServiceNextGetArticle</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <masterLabel>Get Knowledge Article (Service Next)</masterLabel>
+</GenAiFunction>

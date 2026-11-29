@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Assign to the External Client App's "Run As" integration user (Cases + Knowledge signals from the site). -->
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Service Next Integration</label>
+    <description>Lets the Service Next site create Cases, write Knowledge signals and read customers' cases.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <objectPermissions>
+        <object>Knowledge_Signal__c</object>
+        <allowCreate>true</allowCreate>
+        <allowRead>true</allowRead>
+        <allowEdit>false</allowEdit>
+        <allowDelete>false</allowDelete>
+        <modifyAllRecords>false</modifyAllRecords>
+        <viewAllRecords>false</viewAllRecords>
+    </objectPermissions>
+    <objectPermissions>
+        <object>Case</object>
+        <allowCreate>true</allowCreate>
+        <allowRead>true</allowRead>
+        <allowEdit>true</allowEdit>
+        <allowDelete>false</allowDelete>
+        <modifyAllRecords>false</modifyAllRecords>
+        <viewAllRecords>true</viewAllRecords>
+    </objectPermissions>
+    <fieldPermissions><field>Case.Viewed_Articles__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+    <fieldPermissions><field>Case.Deflection_Query__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+    <fieldPermissions><field>Knowledge_Signal__c.Vote__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+    <fieldPermissions><field>Knowledge_Signal__c.Article_Id__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+    <fieldPermissions><field>Knowledge_Signal__c.Article_Number__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+    <fieldPermissions><field>Knowledge_Signal__c.Article_Title__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+    <fieldPermissions><field>Knowledge_Signal__c.Comment__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+    <fieldPermissions><field>Knowledge_Signal__c.Query__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+    <fieldPermissions><field>Knowledge_Signal__c.Url__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+    <fieldPermissions><field>Knowledge_Signal__c.Channel__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+    <fieldPermissions><field>Knowledge_Signal__c.Case__c</field><editable>true</editable><readable>true</readable></fieldPermissions>
+</PermissionSet>

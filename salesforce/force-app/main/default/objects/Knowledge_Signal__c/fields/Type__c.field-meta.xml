@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type__c</fullName>
+    <label>Type</label>
+    <type>Picklist</type>
+    <required>true</required>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Vote</fullName><default>false</default><label>Vote</label></value>
+            <value><fullName>Comment</fullName><default>false</default><label>Comment</label></value>
+            <value><fullName>Deflection</fullName><default>false</default><label>Deflection</label></value>
+            <value><fullName>NoResults</fullName><default>false</default><label>No Results</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

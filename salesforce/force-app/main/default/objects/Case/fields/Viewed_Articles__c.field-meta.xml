@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Viewed_Articles__c</fullName>
+    <label>Viewed Articles</label>
+    <description>Help center articles the customer read before opening this case (title — URL per line). Set by Service Next.</description>
+    <type>LongTextArea</type>
+    <length>32000</length>
+    <visibleLines>5</visibleLines>
+</CustomField>
